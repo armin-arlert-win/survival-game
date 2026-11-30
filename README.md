@@ -1,8 +1,8 @@
 # ASHEN TIDE — a lighthouse survival game
 
-[![Competition](https://make.fun/badge/best-survival-game-20261130-2200/competition.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![Reward](https://make.fun/badge/best-survival-game-20261130-2200/armin-arlert-win/survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![Leaderboard](https://make.fun/badge/best-survival-game-20261130-2200/leaderboard.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/armin-arlert-win/survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/armin-arlert-win/survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 You are the keeper of a lighthouse on a tidal island. By day, gather wood,
 stone, berries and fish, and build campfires, a hut and snare traps. By
@@ -62,3 +62,5 @@ Build the entry output (copies `game/` + `screenshots/`, writes `dossier.json`):
 ```sh
 MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
+
+<sub>Entered on [make.fun](https://make.fun/?ref=r8j1sy7t&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
